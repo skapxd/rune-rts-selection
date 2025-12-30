@@ -1,3 +1,18 @@
-[gd_scene format=3 uid="uid://clwhyc12cy4wo"]
+[gd_scene load_steps=3 format=3 uid="uid://clwhyc12cy4wo"]
+
+[ext_resource type="Script" path="res://selection_manager.gd" id="1_manager"]
+[ext_resource type="PackedScene" uid="uid://unit_generic_123" path="res://unit.tscn" id="2_unit"]
 
 [node name="Main" type="Node2D"]
+
+[node name="SelectionManager" type="Node2D" parent="."]
+script = ExtResource("1_manager")
+
+[node name="Unit1" parent="." instance=ExtResource("2_unit")]
+position = Vector2(200, 200)
+
+[node name="Unit2" parent="." instance=ExtResource("2_unit")]
+position = Vector2(400, 200)
+
+[node name="Unit3" parent="." instance=ExtResource("2_unit")]
+position = Vector2(300, 350)
